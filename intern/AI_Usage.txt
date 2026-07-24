@@ -1,0 +1,3 @@
+AI USAGE
+
+I used ChatGPT to understand the assignment requirements, improve the website structure, optimize Lighthouse performance, enhance accessibility, and review the overall project. I carefully reviewed all suggestions and implemented, tested, and verified the final code and changes myself.

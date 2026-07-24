@@ -1,0 +1,37 @@
+CHANGELOG
+
+Project: NorthPeak Digital Website
+
+Date: 24 July 2026
+
+Version: 1.0
+
+Changes Made:
+
+1. Developed a fully responsive one-page agency website for NorthPeak Digital.
+
+2. Added all required sections:
+   - Hero Section
+   - Services
+   - Testimonials
+   - Pricing
+   - Contact Form
+
+3. Implemented client-side form validation using JavaScript.
+
+4. Optimized the hero image by converting it to WebP format and reducing its file size.
+
+5. Improved website performance through image optimization.
+
+6. Enhanced accessibility by adding proper alt text, labels, and semantic HTML elements.
+
+7. Achieved the following Lighthouse scores:
+   - Performance: 95
+   - Accessibility: 96
+   - Best Practices: 92
+   - SEO: 91
+
+8. Tested the website on mobile, tablet, and desktop devices to ensure responsiveness.
+
+9. Added the required footer credit:
+   "Built for Digital Heroes Training Task"

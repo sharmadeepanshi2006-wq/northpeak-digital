@@ -112,6 +112,3 @@ form.addEventListener("submit", (event) => {
 const year = document.getElementById("year");
 
 year.textContent = new Date().getFullYear();
-const year = document.getElementById("year");
-
-year.textContent = new Date().getFullYear();
